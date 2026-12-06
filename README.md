@@ -48,13 +48,13 @@ A modern, user-friendly e-commerce platform for buying medicines and healthcare 
 
 An AI-powered website audit agent that analyses a site and reports on its quality and issues. Built with **FastAPI**, **React + Vite** and a local **Ollama** model.
 
-🔗 [Repository](#) *(add link)*
+🔗 [Repository](https://github.com/iamnftlord/SitePulse-AI.git) 
 
 ### 📍 LeadScout (Backend)
 
 A backend service that discovers local businesses, scores them, and audits their websites, built with **FastAPI**, **PostgreSQL**, **Alembic** and **OpenStreetMap/Overpass** data.
 
-🔗 [Repository](#) *(add link)*
+🔗 [Repository](https://github.com/iamnftlord/LeadScout.git)
 
 ## Get in Touch 📬
 
